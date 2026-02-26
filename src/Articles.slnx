@@ -1,6 +1,8 @@
 <Solution>
   <Folder Name="/BuildingBlocks/">
     <Project Path="BuildingBlocks/Articles.Abstractions/Articles.Abstractions.csproj" Id="08c6732b-1889-4c60-a590-283a5ade02a1" />
+    <Project Path="BuildingBlocks/Blocks.Domain/Blocks.Domain.csproj" Id="5959ab5b-b335-4c4e-9acf-ef0944fc9b77" />
+    <Project Path="BuildingBlocks/Blocks.EntityFramework/Blocks.EntityFramework.csproj" Id="ab272793-1f85-4936-9f8e-7d8fafe53f8b" />
   </Folder>
   <Folder Name="/Services/" />
   <Folder Name="/Services/Submission/">
